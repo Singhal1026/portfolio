@@ -1,0 +1,29 @@
+/* Google Fonts — loads at runtime in the browser (not during Next.js build).
+   On Vercel, swap the layout.tsx import back to next/font/google for best performance. */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-outfit: "Outfit", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+/* Section fade-in utility */
+@layer utilities {
+  .section-padding {
+    @apply py-20 px-6 md:px-12 lg:px-24;
+  }
+  .max-content {
+    @apply max-w-5xl mx-auto;
+  }
+}
